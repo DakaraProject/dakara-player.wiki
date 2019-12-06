@@ -33,6 +33,15 @@ git push
 
 ## Create the release
 
+Call the script to create the archive:
+
+```bash
+./create_archive.sh
+```
+
+The distribution and source distribution are created and published on PyPI.
+Just add your username and password when prompted.
+
 On GitHub, draft a new release, set the version number with the created tag ("Existing tag" should read).
 Set the release title with "Version 0.0.0" (with number, you get it?).
 Copy-paste corresponding section of the changelog file in the release description.
